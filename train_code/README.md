@@ -10,6 +10,7 @@ Choose by method and environment. The field guides explain where to begin and wh
 |---|---|---|
 | [Qwopus3.8 27B](./guides/qwen38-27b-colab.md) | Google Colab | [Notebook](./Qwen3.8-27B-Colab.ipynb) |
 | [Qwopus3.5 27B](./guides/qwopus35-27b-colab.md) | Google Colab | [Notebook](./Qwopus3-5-27b-Colab.ipynb) · [Complete PDF guide](../guidePDF/Qwopus3-5-27b-Colab_complete_guide_to_llm_finetuning.pdf) |
+| [Inkling_2_Min_Thinking](./guides/inkling-2-min-thinking.md) | Google Colab | [Notebook](./Inkling_2_Min_Thinking.ipynb) |
 | [Qwen3.5 Neo 9B](./guides/qwen35-9b-neo.md) | Kaggle | [Notebook](./Qwen3.5-9B-Neo-Kaggle.ipynb) |
 | [Qwopus3.5 35B-A3B](./guides/qwopus35-35b-a3b.md) | Kaggle | [Notebook](./Qwopus-3.5-35B-A3B-Kaggle.ipynb) |
 
@@ -26,7 +27,6 @@ Choose by method and environment. The field guides explain where to begin and wh
 |---|---|
 | Qwopus3.8 series | Training scripts and field guides · [Coder-Flash model card](https://huggingface.co/Jackrong/Qwopus3.8-27B-Coder-Flash) |
 | DeepSeek-V4-Pro-Qwen3.5-9B | Distillation and training write-up · [Model card](https://huggingface.co/Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B) |
-| DeepSeek-V4.1-Flash distillation | Distillation recipe and release notes |
 | Qwopus-9B-Coder-Flash-RL-V2 | RL recipe and a standalone GB10 training environment |
 
 ## Export and deployment notes
